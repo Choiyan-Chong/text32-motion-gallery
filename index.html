@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="32 个文本生成动作的 Blender 人体渲染示例，点击卡片播放视频。">
+    <meta name="theme-color" content="#ffffff">
+    <title>32 Motion Examples · 动作视频展示</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">TEXT-TO-MOTION · BLENDER</p>
+        <h1>32 Motion Examples</h1>
+        <p class="subtitle">32 个动作的完整人体渲染示例</p>
+        <p class="play-hint">点击卡片播放 · 支持暂停、进度拖动与全屏</p>
+      </header>
+      <section aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <h2 id="gallery-title">动作视频</h2>
+          <p>32 clips · 5 s each</p>
+        </div>
+        <noscript><p class="noscript">请启用 JavaScript，以便按需加载和播放视频。</p></noscript>
+        <ul class="video-grid">
+          <li class="video-card" data-action="01">
+            <article aria-labelledby="action-01-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-01.mp4" aria-label="动作 01：左手挥手打招呼" aria-describedby="action-01-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 01：左手挥手打招呼">
+                  <img src="posters/action-01.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-01-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-01-title"><span class="action-number">01</span><span class="action-name">左手挥手打招呼</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="02">
+            <article aria-labelledby="action-02-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-02.mp4" aria-label="动作 02：右手挥手打招呼" aria-describedby="action-02-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 02：右手挥手打招呼">
+                  <img src="posters/action-02.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-02-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-02-title"><span class="action-number">02</span><span class="action-name">右手挥手打招呼</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="03">
+            <article aria-labelledby="action-03-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-03.mp4" aria-label="动作 03：左臂向前指路" aria-describedby="action-03-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 03：左臂向前指路">
+                  <img src="posters/action-03.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-03-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-03-title"><span class="action-number">03</span><span class="action-name">左臂向前指路</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="04">
+            <article aria-labelledby="action-04-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-04.mp4" aria-label="动作 04：右臂向前指路" aria-describedby="action-04-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 04：右臂向前指路">
+                  <img src="posters/action-04.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-04-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-04-title"><span class="action-number">04</span><span class="action-name">右臂向前指路</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="05">
+            <article aria-labelledby="action-05-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-05.mp4" aria-label="动作 05：左手模拟接电话" aria-describedby="action-05-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 05：左手模拟接电话">
+                  <img src="posters/action-05.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-05-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-05-title"><span class="action-number">05</span><span class="action-name">左手模拟接电话</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="06">
+            <article aria-labelledby="action-06-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-06.mp4" aria-label="动作 06：右手模拟接电话" aria-describedby="action-06-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 06：右手模拟接电话">
+                  <img src="posters/action-06.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-06-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-06-title"><span class="action-number">06</span><span class="action-name">右手模拟接电话</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="07">
+            <article aria-labelledby="action-07-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-07.mp4" aria-label="动作 07：左手模拟端杯喝水" aria-describedby="action-07-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 07：左手模拟端杯喝水">
+                  <img src="posters/action-07.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-07-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-07-title"><span class="action-number">07</span><span class="action-name">左手模拟端杯喝水</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="08">
+            <article aria-labelledby="action-08-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-08.mp4" aria-label="动作 08：右手模拟端杯喝水" aria-describedby="action-08-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 08：右手模拟端杯喝水">
+                  <img src="posters/action-08.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-08-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-08-title"><span class="action-number">08</span><span class="action-name">右手模拟端杯喝水</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="09">
+            <article aria-labelledby="action-09-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-09.mp4" aria-label="动作 09：左拳向前出拳" aria-describedby="action-09-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 09：左拳向前出拳">
+                  <img src="posters/action-09.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-09-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-09-title"><span class="action-number">09</span><span class="action-name">左拳向前出拳</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="10">
+            <article aria-labelledby="action-10-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-10.mp4" aria-label="动作 10：右拳向前出拳" aria-describedby="action-10-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 10：右拳向前出拳">
+                  <img src="posters/action-10.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-10-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-10-title"><span class="action-number">10</span><span class="action-name">右拳向前出拳</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="11">
+            <article aria-labelledby="action-11-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-11.mp4" aria-label="动作 11：左手模拟搅拌" aria-describedby="action-11-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 11：左手模拟搅拌">
+                  <img src="posters/action-11.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-11-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-11-title"><span class="action-number">11</span><span class="action-name">左手模拟搅拌</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="12">
+            <article aria-labelledby="action-12-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-12.mp4" aria-label="动作 12：右手模拟搅拌" aria-describedby="action-12-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 12：右手模拟搅拌">
+                  <img src="posters/action-12.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-12-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-12-title"><span class="action-number">12</span><span class="action-name">右手模拟搅拌</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="13">
+            <article aria-labelledby="action-13-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-13.mp4" aria-label="动作 13：左手敬礼" aria-describedby="action-13-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 13：左手敬礼">
+                  <img src="posters/action-13.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-13-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-13-title"><span class="action-number">13</span><span class="action-name">左手敬礼</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="14">
+            <article aria-labelledby="action-14-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-14.mp4" aria-label="动作 14：右手敬礼" aria-describedby="action-14-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 14：右手敬礼">
+                  <img src="posters/action-14.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-14-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-14-title"><span class="action-number">14</span><span class="action-name">右手敬礼</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="15">
+            <article aria-labelledby="action-15-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-15.mp4" aria-label="动作 15：鼓掌" aria-describedby="action-15-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 15：鼓掌">
+                  <img src="posters/action-15.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-15-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-15-title"><span class="action-number">15</span><span class="action-name">鼓掌</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="16">
+            <article aria-labelledby="action-16-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-16.mp4" aria-label="动作 16：双手护住脸部" aria-describedby="action-16-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 16：双手护住脸部">
+                  <img src="posters/action-16.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-16-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-16-title"><span class="action-number">16</span><span class="action-name">双手护住脸部</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="17">
+            <article aria-labelledby="action-17-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-17.mp4" aria-label="动作 17：左侧肘击" aria-describedby="action-17-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 17：左侧肘击">
+                  <img src="posters/action-17.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-17-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-17-title"><span class="action-number">17</span><span class="action-name">左侧肘击</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="18">
+            <article aria-labelledby="action-18-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-18.mp4" aria-label="动作 18：双臂屈肘弯举" aria-describedby="action-18-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 18：双臂屈肘弯举">
+                  <img src="posters/action-18.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-18-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-18-title"><span class="action-number">18</span><span class="action-name">双臂屈肘弯举</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="19">
+            <article aria-labelledby="action-19-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-19.mp4" aria-label="动作 19：模拟拉弓射箭" aria-describedby="action-19-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 19：模拟拉弓射箭">
+                  <img src="posters/action-19.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-19-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-19-title"><span class="action-number">19</span><span class="action-name">模拟拉弓射箭</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="20">
+            <article aria-labelledby="action-20-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-20.mp4" aria-label="动作 20：模拟弹吉他" aria-describedby="action-20-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 20：模拟弹吉他">
+                  <img src="posters/action-20.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-20-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-20-title"><span class="action-number">20</span><span class="action-name">模拟弹吉他</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="21">
+            <article aria-labelledby="action-21-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-21.mp4" aria-label="动作 21：模拟打鼓" aria-describedby="action-21-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 21：模拟打鼓">
+                  <img src="posters/action-21.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-21-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-21-title"><span class="action-number">21</span><span class="action-name">模拟打鼓</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="22">
+            <article aria-labelledby="action-22-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-22.mp4" aria-label="动作 22：双手向前推" aria-describedby="action-22-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 22：双手向前推">
+                  <img src="posters/action-22.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-22-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-22-title"><span class="action-number">22</span><span class="action-name">双手向前推</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="23">
+            <article aria-labelledby="action-23-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-23.mp4" aria-label="动作 23：模拟扫帚推扫" aria-describedby="action-23-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 23：模拟扫帚推扫">
+                  <img src="posters/action-23.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-23-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-23-title"><span class="action-number">23</span><span class="action-name">模拟扫帚推扫</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="24">
+            <article aria-labelledby="action-24-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-24.mp4" aria-label="动作 24：拉开窗帘" aria-describedby="action-24-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 24：拉开窗帘">
+                  <img src="posters/action-24.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-24-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-24-title"><span class="action-number">24</span><span class="action-name">拉开窗帘</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="25">
+            <article aria-labelledby="action-25-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-25.mp4" aria-label="动作 25：直臂侧平举" aria-describedby="action-25-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 25：直臂侧平举">
+                  <img src="posters/action-25.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-25-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-25-title"><span class="action-number">25</span><span class="action-name">直臂侧平举</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="26">
+            <article aria-labelledby="action-26-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-26.mp4" aria-label="动作 26：左手模拟过肩投球" aria-describedby="action-26-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 26：左手模拟过肩投球">
+                  <img src="posters/action-26.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-26-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-26-title"><span class="action-number">26</span><span class="action-name">左手模拟过肩投球</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="27">
+            <article aria-labelledby="action-27-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-27.mp4" aria-label="动作 27：右手模拟过肩投球" aria-describedby="action-27-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 27：右手模拟过肩投球">
+                  <img src="posters/action-27.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-27-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-27-title"><span class="action-number">27</span><span class="action-name">右手模拟过肩投球</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="28">
+            <article aria-labelledby="action-28-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-28.mp4" aria-label="动作 28：左手拉开门" aria-describedby="action-28-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 28：左手拉开门">
+                  <img src="posters/action-28.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-28-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-28-title"><span class="action-number">28</span><span class="action-name">左手拉开门</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="29">
+            <article aria-labelledby="action-29-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-29.mp4" aria-label="动作 29：右手拉开门" aria-describedby="action-29-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 29：右手拉开门">
+                  <img src="posters/action-29.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-29-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-29-title"><span class="action-number">29</span><span class="action-name">右手拉开门</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="30">
+            <article aria-labelledby="action-30-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-30.mp4" aria-label="动作 30：右侧肘击" aria-describedby="action-30-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 30：右侧肘击">
+                  <img src="posters/action-30.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-30-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-30-title"><span class="action-number">30</span><span class="action-name">右侧肘击</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="31">
+            <article aria-labelledby="action-31-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-31.mp4" aria-label="动作 31：模拟拉小提琴" aria-describedby="action-31-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 31：模拟拉小提琴">
+                  <img src="posters/action-31.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-31-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-31-title"><span class="action-number">31</span><span class="action-name">模拟拉小提琴</span></h3>
+            </article>
+          </li>
+          <li class="video-card" data-action="32">
+            <article aria-labelledby="action-32-title">
+              <div class="media">
+                <video controls preload="none" playsinline data-src="videos/action-32.mp4" aria-label="动作 32：右手模拟乒乓球挥拍" aria-describedby="action-32-status" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-button" type="button" aria-label="播放动作 32：右手模拟乒乓球挥拍">
+                  <img src="posters/action-32.jpg" loading="lazy" decoding="async" width="640" height="480" alt="" draggable="false">
+                  <span class="play-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+                </button>
+                <p class="media-status" id="action-32-status" role="status" hidden></p>
+              </div>
+              <h3 class="card-caption" id="action-32-title"><span class="action-number">32</span><span class="action-name">右手模拟乒乓球挥拍</span></h3>
+            </article>
+          </li>
+        </ul>
+      </section>
+      <footer class="footer">Text-to-Motion · Blender 3D Renderings</footer>
+    </main>
+  </body>
+</html>
